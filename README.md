@@ -27,4 +27,4 @@ Just don't use my Firebase key because that means I have to disable your account
 at my own expense. It wouldn't benefit you in any way.
 
 ## AGENTS
-[wip]
+Read AGENTS.md
