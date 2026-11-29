@@ -1,8 +1,10 @@
+## ***This repo is not intended for public usage***
+
 # sprolm
 Personal LLM provider with logins, cloud storage, local hosting, zero-knowledge infrasturucture, etc.
 
 ## Intention
-This repo is not intended for public usage, and if any usage other than that permitted by me will be monitored.
+***This repo is not intended for public usage***, and if any usage other than that permitted by me will be monitored.
 If any unintended usage is found, immediate termination of services with no data recovery is imminent.
 
 In simple terms:
